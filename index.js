@@ -10,3 +10,6 @@ function divide(a,b){
 function sub(a,b){
     return a-b;
 }
+function getusers(){
+    return [{id:1,name:"Nitesh"}]
+}
