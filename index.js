@@ -13,6 +13,3 @@ function sub(a,b){
 function getusers(){
     return [{id:1,name:"Nitesh"}]
 }
-function getblogs(){
-    return [{id:1,title:"my blog",body:"coding mtlb coding blocks"}]
-}
